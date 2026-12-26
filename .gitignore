@@ -1,0 +1,9 @@
+# C++ build outputs
+*.o
+/route
+/route_test
+/build/
+*.dSYM/
+
+# macOS
+.DS_Store
